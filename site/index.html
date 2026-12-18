@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="theme-dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A→Z DSA — Practice Arena</title>
+<meta name="description" content="A LeetCode-style practice arena built from a personal C++ DSA notebook: 47 problems, a code editor, auto-graded tests and progress tracking.">
+<meta property="og:title" content="A→Z DSA — Practice Arena">
+<meta property="og:description" content="47 DSA problems with a code editor, hidden tests and progress tracking.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/problems">
+    <span class="brand-mark">A→Z</span>
+    <span class="brand-text">DSA<em>arena</em></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#/problems" data-nav="problems">Problems</a>
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/sheet" data-nav="sheet">Sheet</a>
+  </nav>
+  <div class="top-right">
+    <div class="streak" id="streakChip" title="Days in a row with an accepted solution">
+      <span class="flame">◆</span><b id="streakNum">0</b><span class="streak-lbl">day streak</span>
+    </div>
+    <div class="solved-chip" id="solvedChip" title="Problems solved">
+      <svg viewBox="0 0 36 36" class="ring-sm" aria-hidden="true">
+        <circle cx="18" cy="18" r="15" class="ring-bg"></circle>
+        <circle cx="18" cy="18" r="15" class="ring-fg" id="ringSm" pathLength="100" stroke-dasharray="0 100"></circle>
+      </svg>
+      <span><b id="solvedNum">0</b>/<span id="totalNum">0</span></span>
+    </div>
+    <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+  </div>
+</header>
+
+<main id="view" class="view"></main>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<script src="js/problems-1.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/problems-2.js"></script>
+<script src="js/problems-3.js"></script>
+<script src="js/judge.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

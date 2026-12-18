@@ -1,0 +1,9 @@
+{
+  "title": "A→Z DSA — Practice Arena",
+  "collections": {
+    "solves": {
+      "rule": "public-guestbook",
+      "fields": ["slug", "difficulty", "ts", "device"]
+    }
+  }
+}
