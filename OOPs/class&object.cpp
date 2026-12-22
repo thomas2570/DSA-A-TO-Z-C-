@@ -3,8 +3,9 @@ using namespace std;
 
 class student {
    // properties
-
+ private:
    string name;
+   public:
    float cgpa;
 
    // methods
@@ -27,6 +28,7 @@ class student {
 
 int main(){
     student s1; // object
+    s1.cgpa = 9.0
 
     cout << sizeof(s1) << endl;
     return 0;
